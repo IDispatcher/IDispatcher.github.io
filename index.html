@@ -16,23 +16,25 @@
       <img src="CV Photo2.png" class="photo" />
 
       <div class="phone">
-        <a href="tel:+380985514090">
-          <img class="icon" src="Phone Shape.png" />380 98 55 140 90</a
-        >
+        <a href="tel:+380772021012">
+          <img class="icon" src="Phone Shape.png" />+380 77 202 10 12</a>
       </div>
       <div class="mail">
         <a href="mailto:IDispatcher@gmail.com">
-          <img class="icon" src="Mail Shape.png" />IDispatcher@gmail.com</a
-        >
+          <img class="icon" src="Mail Shape.png" />IDispatcher@gmail.com</a>
       </div>
 
-      <div class="skype">
-        <a href="skype:IDispatcher?chat">
-          <img class="icon" src="Skype Shape.png" />Skype chat</a
-        >
+      <div class="linkedin">
+        <a href="https://www.linkedin.com/in/vlad-kutetskyi-18a84411">
+          <img class="icon" src="https://www.linkedin.com/favicon.ico" />LinkedIn</a>
+      </div>
+      <div class="pdf-download">
+        <a href="Vlad.Kutetskyi.CV.pdf" download>
+          <!-- <img class="icon" src="Pdf Shape.png" alt="" />Download as PDF</a> -->
+           <img class="icon" src="PDF White Icon.png" alt="" />Download as PDF</a>
       </div>
       <div class="skills">
-        <h2>Skills</h2>
+        <h2>Core skills</h2>
         <ul>
           <li>System design</li>
           <li>Coding & code review</li>
@@ -65,34 +67,17 @@
           <li>Microsoft Sql 2000 - 2012, Sqlite</li>
         </ul>
       </div>
-      <div>
-        <a href="Vlad.Kutetskyi.CV.pdf" download>
-          <img
-            class="save-as-pdf"
-            src="Pdf Shape.png"
-            alt="Save as pdf"
-            title="Save as pdf"
-          />
-        </a>
-      </div>
     </aside>
 
     <main class="content">
       <h1>Vlad Kutetskyi</h1>
       <span class="title">Software engineer</span>
-      <ul class="summary">
-        <li>
-          Knowledge of .NET stack technologies: C#, WPF, ASP.NET MVC and WCF
-        </li>
-        <li>Knowledge of front-end stack: CSS, HTML, JS</li>
-        <li>Understanding of full software life cycle processes</li>
-        <li>
-          Good understanding of how computer hardware and operating systems work
-        </li>
-        <li>Object-oriented and functional programming</li>
-        <li>Developing multitier enterprise solutions</li>
-        <li>Creating user-friendly products</li>
-      </ul>
+      <p class="summary">
+        Software engineer with 14+ years of experience building and supporting
+        business-critical applications. Focused on backend development with C#/.NET,
+        service integration, testing, and delivering reliable software across the
+        full development lifecycle.
+      </p>
       <div class="divider">
         <strong>experience</strong>
       </div>
@@ -103,13 +88,40 @@
             <span class="company-name">Globallogic</span>
             <span class="period">July 2019 - now</span>
 
-            <div class="project-name">Symbotic</div>
-            <div class="project-description">
-              Fully Autonomous, End-To-End Supply Chain Solution. Automates inbound, outbound and storage structure operations.
-            </div>
-            <p>
-              <span class="stack">Stack: </span>C#, .NET Core 3.0, .NET Framework 4.8, MS Sql, RabbitMQ, Docker, Git
-            </p>
+            <section class="project">
+              <h3 class="project-name">Symbotic</h3>
+              <p class="project-description">
+                An end-to-end autonomous warehouse solution that automates
+                inbound, outbound, and storage operations. Owned the full
+                development lifecycle for four services, from architecture and
+                backend implementation through testing, production support, and
+                releases, as part of a 12-person cross-functional team.
+              </p>
+              <p class="project-stack">
+                <span class="stack">Stack:</span> C#, .NET,
+                .NET Framework 4.8, MS SQL Server, RabbitMQ, Docker, Git, CI/CD
+              </p>
+              <div class="project-section">
+                <h4>Key responsibilities</h4>
+                <ul>
+                  <li>Designed, developed, and maintained backend services in .NET.</li>
+                  <li>Built asynchronous service-to-service communication with RabbitMQ.</li>
+                  <li>Led cross-team design sessions and clarified service contracts with partner teams.</li>
+                  <li>Developed and maintained unit, service, and functional tests.</li>
+                  <li>Reviewed code, improved GitFlow practices, and supported CI/CD and releases.</li>
+                  <li>Improved performance, refactored code, and strengthened service reliability.</li>
+                </ul>
+              </div>
+              <div class="project-section">
+                <h4>Key achievements</h4>
+                <ul>
+                  <li>Independently designed and delivered a pallet-validation microservice.</li>
+                  <li>Implemented hot-reload configuration for two legacy services, increasing warehouse throughput by 15%.</li>
+                  <li>Resolved complex production support issues to restore and maintain service operation.</li>
+                  <li>Improved warehouse outbound planning to support more effective goods dispatch.</li>
+                </ul>
+              </div>
+            </section>
         </div>
         <!---------------------------------------------------------------------------------------------------->
         <div class="company">
@@ -118,27 +130,63 @@
             <span class="company-name">Softserve</span>
             <span class="period">February 2014 - June 2019</span>
 
-            <div class="project-name">Panasonic VRF</div>
-            <div class="project-description">
-              Desktop designer application for 2D and 3D modelling of cooling
-              and heating systems, calculating the system workload and
-              maintenance costs, and exporting obtained data into different
-              formats.
-            </div>
-            <p>
-              <span class="stack">Stack: </span>C#, .NET Framework, DevExpress,
-              MS Access, Git , Autocad
-            </p>
+            <section class="project">
+              <h3 class="project-name">Panasonic VRF</h3>
+              <p class="project-description">
+                A desktop application for designing heating and cooling
+                systems, estimating system workloads and maintenance costs, and
+                exporting project data.
+              </p>
+              <p class="project-stack">
+                <span class="stack">Stack:</span> C#, .NET Framework, DevExpress,
+                MS Access, Git, AutoCAD
+              </p>
+              <div class="project-section">
+                <h4>Key responsibilities</h4>
+                <ul>
+                  <li>Developed and maintained desktop application features for HVAC system design.</li>
+                  <li>Implemented workflows for 2D and 3D system modeling.</li>
+                  <li>Supported calculations for system workload and maintenance costs.</li>
+                  <li>Worked on exporting design and calculation data to supported formats.</li>
+                  <li>Maintained application components built with .NET Framework and DevExpress.</li>
+                </ul>
+              </div>
+              <div class="project-section">
+                <h4>Key achievements</h4>
+                <ul>
+                  <li>Contributed to a unified desktop workflow for modeling HVAC systems and assessing their operational requirements.</li>
+                  <li>Helped users move design and cost-estimation data into downstream workflows through export functionality.</li>
+                </ul>
+              </div>
+            </section>
 
-            <div class="project-name">Orion VoIP Monitor</div>
-            <div class="project-description">
-              Complex toolset for VoIP & WAN Performance Monitoring &
-              Troubleshooting.
-            </div>
-            <p>
-              <span class="stack">Stack: </span> C#, ASP.NET, Infragistics,
-              JavaScript, CSS, P4, MS SQL
-            </p>
+            <section class="project">
+              <h3 class="project-name">Orion VoIP Monitor</h3>
+              <p class="project-description">
+                A monitoring and troubleshooting toolset for VoIP and WAN
+                performance.
+              </p>
+              <p class="project-stack">
+                <span class="stack">Stack:</span> C#, ASP.NET, Infragistics,
+                JavaScript, CSS, Perforce (P4), MS SQL Server
+              </p>
+              <div class="project-section">
+                <h4>Key responsibilities</h4>
+                <ul>
+                  <li>Developed and maintained application features for VoIP and WAN monitoring.</li>
+                  <li>Built and updated web interfaces using ASP.NET, Infragistics, JavaScript, and CSS.</li>
+                  <li>Worked with SQL Server-backed application data and existing monitoring workflows.</li>
+                  <li>Investigated and fixed issues affecting monitoring and troubleshooting features.</li>
+                </ul>
+              </div>
+              <div class="project-section">
+                <h4>Key achievements</h4>
+                <ul>
+                  <li>Contributed to a consolidated toolset that helps teams monitor network performance and investigate VoIP and WAN issues.</li>
+                  <li>Delivered application improvements that supported day-to-day network monitoring and troubleshooting workflows.</li>
+                </ul>
+              </div>
+            </section>
           </div>
         </div>
         <!---------------------------------------------------------------------------------------------------->
