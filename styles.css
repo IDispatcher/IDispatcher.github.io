@@ -5,6 +5,10 @@ body {
   line-height: 1.45;
 }
 
+.print-only {
+  display: none;
+}
+
 .side,
 .content {
   font-family: "Clear Sans", "Roboto", Verdana, sans-serif;

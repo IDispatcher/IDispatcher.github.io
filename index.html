@@ -3,6 +3,7 @@
 <html>
   <head>
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="print.css" media="print" />
     <link
       rel="stylesheet"
       type="text/css"
@@ -68,12 +69,23 @@
     <main class="content">
       <h1>Vlad Kutetskyi</h1>
       <span class="title">Software engineer</span>
+      <p class="print-only print-contact">
+        <a href="tel:+380772021012">+380 77 202 10 12</a> ·
+        <a href="mailto:IDispatcher@gmail.com">IDispatcher@gmail.com</a> ·
+        <a href="https://www.linkedin.com/in/vlad-kutetskyi-18a84411">LinkedIn</a>
+      </p>
       <p class="summary">
-        Software engineer with 14+ years of experience building and supporting
+        Software engineer with 12+ years of experience building and supporting
         business-critical applications. Focused on backend development with C#/.NET,
         service integration, testing, and delivering reliable software across the
         full development lifecycle.
       </p>
+      <div class="print-only print-skills">
+        <h2>Skills</h2>
+        <p><strong>Architecture:</strong> Backend and service architecture, microservices, asynchronous messaging, system integration, contract design, performance optimization.</p>
+        <p><strong>Stack:</strong> C#, .NET, ASP.NET, MS SQL Server, T-SQL, RabbitMQ, Docker, Git, CI/CD.</p>
+        <p><strong>Delivery:</strong> Unit, service and functional testing, GitFlow, production support, code review.</p>
+      </div>
       <div class="divider">
         <strong>experience</strong>
       </div>
@@ -120,7 +132,7 @@
             </section>
         </div>
         <!---------------------------------------------------------------------------------------------------->
-        <div class="company">
+        <div class="company company-new-page">
           <img class="company-logo" src="SoftServe.png" />
           <div class="projects">
             <span class="company-name">Softserve</span>
